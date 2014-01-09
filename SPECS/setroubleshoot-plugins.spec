@@ -1,6 +1,6 @@
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.0.58
+Version: 3.0.59
 Release: 1%{?dist}
 License: GPLv2+
 Group: Applications/System
@@ -44,6 +44,13 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Thu Jan 9 2014 Dan Walsh <dwalsh@redhat.com> - 3.0.59-1
+- Update translations.
+Resolves: #1030375
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.0.58-2
+- Mass rebuild 2013-12-27
+
 * Thu Aug 22 2013 Dan Walsh <dwalsh@redhat.com> - 3.0.58-1
 - Update Translations
 

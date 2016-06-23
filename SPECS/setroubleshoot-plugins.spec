@@ -1,13 +1,16 @@
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
 Version: 3.0.59
-Release: 1%{?dist}
+Release: 2%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://fedorahosted.org/setroubleshoot
 # git clone git://git.fedorahosted.org/git/setroubleshoot.git; cd setroubleshoot
 # git archive --prefix setroubleshoot-plugins-3.0.10/426cf8ea7a38e8c5179981219d831368161b65f2 > setroubleshoot-plugins-3.0.10.tar.gz
 Source0: %{name}-%{version}.tar.gz
+# https://bugzilla.redhat.com/show_bug.cgi?id=1332644
+# https://bugzilla.redhat.com/show_bug.cgi?id=1339250
+Patch1: setroubleshoot-plugins-commands-getoutput-getstatusoutput.patch
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 
@@ -25,6 +28,7 @@ to interpret SELinux AVC denials.
 
 %prep
 %setup -q
+%patch1 -p1 -b .commands_output
 
 %build
 %configure
@@ -44,6 +48,10 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Thu May 26 2016 Petr Lautrbach <plautrba@redhat.com> - 3.0.59-2
+- Don't use commands.get*output()
+Resolves: CVE-2016-4444, CVE-2016-4446
+
 * Thu Jan 9 2014 Dan Walsh <dwalsh@redhat.com> - 3.0.59-1
 - Update translations.
 Resolves: #1030375

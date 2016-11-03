@@ -1,22 +1,20 @@
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.0.59
-Release: 2%{?dist}
+Version: 3.0.64
+Release: 2.1%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://fedorahosted.org/setroubleshoot
-# git clone git://git.fedorahosted.org/git/setroubleshoot.git; cd setroubleshoot
-# git archive --prefix setroubleshoot-plugins-3.0.10/426cf8ea7a38e8c5179981219d831368161b65f2 > setroubleshoot-plugins-3.0.10.tar.gz
-Source0: %{name}-%{version}.tar.gz
-# https://bugzilla.redhat.com/show_bug.cgi?id=1332644
-# https://bugzilla.redhat.com/show_bug.cgi?id=1339250
-Patch1: setroubleshoot-plugins-commands-getoutput-getstatusoutput.patch
+Source0: https://fedorahosted.org/releases/s/e/setroubleshoot/%{name}-%{version}.tar.gz
+# https://bugzilla.redhat.com/show_bug.cgi?id=1030376
+Source1: ru.po
+Patch1: setroubleshoot-plugins-translations.patch
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 
 BuildRequires: perl-XML-Parser
 BuildRequires: intltool gettext python
-Requires: setroubleshoot-server >= 3.1.16-1
+Requires: setroubleshoot-server >= 3.2.26
 
 %define pkgdocdir %{_datadir}/doc/%{name}-%{version}
 
@@ -28,7 +26,8 @@ to interpret SELinux AVC denials.
 
 %prep
 %setup -q
-%patch1 -p1 -b .commands_output
+%patch1 -p1
+cp %{SOURCE1} po/
 
 %build
 %configure
@@ -48,6 +47,21 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Wed Sep 07 2016 Petr Lautrbach <plautrba@redhat.com> 3.0.64-2.1
+- Update translations.
+
+* Fri Jul 22 2016 Petr Lautrbach <plautrba@redhat.com> 3.0.64-1
+- Update translations.
+
+* Fri Jul 01 2016 Petr Lautrbach <plautrba@redhat.com> - 3.0.63-1
+- Update translations.
+Resolves: rhbz#1030376
+
+* Mon Jun 06 2016 Petr Lautrbach <plautrba@redhat.com> - 3.0.62-1
+- Suggest my-<command>.pp modules instead of mypol.pp (#1329037)
+- Fix sshd_root.py setroubleshoot plugin to cover only /root/.ssh path as intended
+- Suggest to use ausearch instead of grep
+
 * Thu May 26 2016 Petr Lautrbach <plautrba@redhat.com> - 3.0.59-2
 - Don't use commands.get*output()
 Resolves: CVE-2016-4444, CVE-2016-4446

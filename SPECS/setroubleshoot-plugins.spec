@@ -1,7 +1,7 @@
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
 Version: 3.0.67
-Release: 3%{?dist}
+Release: 4%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://fedorahosted.org/setroubleshoot
@@ -12,6 +12,7 @@ Source0: https://releases.pagure.org/setroubleshoot/%{name}-%{version}.tar.gz
 Patch1: 0001-Update-translations.patch
 Patch2: 0002-plugins-Handle-no-allowed_target_types-properly.patch
 Patch3: 0003-plugins-bind_ports-Add-missing-parenthesis.patch
+Patch4: 0004-Update-translations.patch
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 
@@ -50,6 +51,9 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Tue Jun 11 2019 Vit Mojzis <vmojzis@redhat.com> - 3.0.67-4
+- Update translations (#1689859)
+
 * Tue Aug 07 2018 Vit Mojzis <vmojzis@redhat.com> - 3.0.67-3
 - Handle no "allowed_target_types" properly (#1460642, #1460648)
 

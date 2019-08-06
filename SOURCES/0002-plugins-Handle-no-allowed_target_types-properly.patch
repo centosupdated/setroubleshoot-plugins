@@ -1,7 +1,7 @@
 From a477b7bf9b69d1638e535371c4882ad400d7f39f Mon Sep 17 00:00:00 2001
 From: Vit Mojzis <vmojzis@redhat.com>
 Date: Mon, 6 Aug 2018 15:55:07 +0200
-Subject: [PATCH 2/3] plugins: Handle no "allowed_target_types" properly
+Subject: [PATCH 2/4] plugins: Handle no "allowed_target_types" properly
 
 These plugins are not helpful in case there are no allowed_target_types.
 
@@ -59,5 +59,5 @@ index bedcb21..d376945 100644
  
          return None
 -- 
-2.14.3
+2.17.2
 

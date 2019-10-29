@@ -1,0 +1,2180 @@
+From d5302387f0fb8cb4cc819b442a8cb9ecf93f208d Mon Sep 17 00:00:00 2001
+From: Vit Mojzis <vmojzis@redhat.com>
+Date: Mon, 30 Jul 2018 16:56:00 +0200
+Subject: [PATCH 1/4] Update translations
+
+Source
+    https://fedora.zanata.org/iteration/view/setroubleshoot/stable
+
+Resolves: rhbz#1569462, rhbz#1569463
+---
+ plugins/po/as.po    | 18 ++++++++++++------
+ plugins/po/bg.po    | 18 ++++++++++++------
+ plugins/po/bn.po    | 18 ++++++++++++------
+ plugins/po/bn_IN.po | 20 +++++++++++++-------
+ plugins/po/ca.po    | 18 ++++++++++++------
+ plugins/po/cs.po    | 21 +++++++++++++++------
+ plugins/po/da.po    | 18 ++++++++++++------
+ plugins/po/de.po    | 20 +++++++++++++-------
+ plugins/po/en_GB.po | 20 +++++++++++++-------
+ plugins/po/es.po    | 21 +++++++++++++++------
+ plugins/po/eu.po    | 18 ++++++++++++------
+ plugins/po/fi.po    | 18 ++++++++++++------
+ plugins/po/fr.po    | 18 ++++++++++++------
+ plugins/po/gu.po    | 18 ++++++++++++------
+ plugins/po/hi.po    | 18 ++++++++++++------
+ plugins/po/hu.po    | 18 ++++++++++++------
+ plugins/po/it.po    | 18 ++++++++++++------
+ plugins/po/ja.po    | 21 +++++++++++++++------
+ plugins/po/kn.po    | 18 ++++++++++++------
+ plugins/po/ko.po    | 18 ++++++++++++------
+ plugins/po/ml.po    | 18 ++++++++++++------
+ plugins/po/mr.po    | 18 ++++++++++++------
+ plugins/po/nl.po    | 21 +++++++++++++++------
+ plugins/po/or.po    | 18 ++++++++++++------
+ plugins/po/pa.po    | 18 ++++++++++++------
+ plugins/po/pl.po    | 21 +++++++++++++++------
+ plugins/po/pt.po    | 18 ++++++++++++------
+ plugins/po/pt_BR.po | 20 +++++++++++++-------
+ plugins/po/ru.po    | 18 ++++++++++++------
+ plugins/po/sr.po    | 18 ++++++++++++------
+ plugins/po/sv.po    | 26 +++++++++++++++++++-------
+ plugins/po/ta.po    | 18 ++++++++++++------
+ plugins/po/te.po    | 18 ++++++++++++------
+ plugins/po/uk.po    | 21 +++++++++++++++------
+ plugins/po/zh_CN.po | 20 +++++++++++++-------
+ plugins/po/zh_TW.po | 28 +++++++++++++++++++++-------
+ 36 files changed, 471 insertions(+), 223 deletions(-)
+
+diff --git a/plugins/po/as.po b/plugins/po/as.po
+index 1704386..c77a639 100644
+--- a/plugins/po/as.po
++++ b/plugins/po/as.po
+@@ -9,17 +9,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Assamese (http://www.transifex.com/projects/p/fedora/language/"
+ "as/)\n"
+ "Language: as\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -765,21 +765,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "আপুনি ইয়াক এটা বাগ হিচাপে সংবাদ দিব লাগিব।\n"
+ "আপুনি এই অভিগমৰ অনুমতি দিবলে এটা স্থানীয় নীতি মডিউল সৃজন কৰিব পাৰে।"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/bg.po b/plugins/po/bg.po
+index 5b26dd1..436caf1 100644
+--- a/plugins/po/bg.po
++++ b/plugins/po/bg.po
+@@ -11,17 +11,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Bulgarian (http://www.transifex.com/projects/p/fedora/"
+ "language/bg/)\n"
+ "Language: bg\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -760,21 +760,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "Вие ще трябва да докладвате този бъг.\n"
+ "Можете да генерирате модул с локална политика за да позволите този достъп."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/bn.po b/plugins/po/bn.po
+index ca655e8..9258623 100644
+--- a/plugins/po/bn.po
++++ b/plugins/po/bn.po
+@@ -16,17 +16,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Bengali (http://www.transifex.com/projects/p/fedora/language/"
+ "bn/)\n"
+ "Language: bn\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -770,21 +770,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "এটি বাগ হিসাবে দায়ের করা উচিত।\n"
+ "এই অধিকার প্রদান করার জন্য স্থানীয় নিয়মনীতির মডিউল প্রস্তুত করা যাবে।"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/bn_IN.po b/plugins/po/bn_IN.po
+index 08c424f..b79f5f5 100644
+--- a/plugins/po/bn_IN.po
++++ b/plugins/po/bn_IN.po
+@@ -12,17 +12,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Bengali (India) (http://www.transifex.com/projects/p/fedora/"
+ "language/bn_IN/)\n"
+-"Language: bn-IN\n"
++"Language: bn_IN\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -774,21 +774,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "এটি বাগ হিসাবে দায়ের করা উচিত।\n"
+ "এই অধিকার প্রদান করার জন্য স্থানীয় নিয়মনীতির মডিউল প্রস্তুত করা যাবে।"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/ca.po b/plugins/po/ca.po
+index 6bd1126..c2f818e 100644
+--- a/plugins/po/ca.po
++++ b/plugins/po/ca.po
+@@ -13,17 +13,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-10-26 09:45-0400\n"
++"PO-Revision-Date: 2017-10-26 09:45+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Catalan (http://www.transifex.com/projects/p/fedora/language/"
+ "ca/)\n"
+ "Language: ca\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -863,7 +863,13 @@ msgstr ""
+ "Si creieu que per defecte $SOURCE_BASE_PATH hauria de tenir la capacitat "
+ "$ACCESS."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -871,7 +877,7 @@ msgstr ""
+ "Si creieu que per defecte $SOURCE_BASE_PATH pot tenir l'accés $ACCESS al "
+ "$TARGET_CLASS $TARGET_BASE_PATH."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -879,7 +885,7 @@ msgstr ""
+ "Heu d'informar d'això com a un error de programari.\n"
+ "Podeu generar un mòdul de política local per a permetre aquest accés."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/cs.po b/plugins/po/cs.po
+index 0734ee4..9d74ea3 100644
+--- a/plugins/po/cs.po
++++ b/plugins/po/cs.po
+@@ -13,21 +13,22 @@
+ # Marek Suchánek <m.suchanek.2@gmail.com>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
+ # Zdenek <chmelarz@gmail.com>, 2017. #zanata
++# Zdenek <chmelarz@gmail.com>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-02 03:57-0400\n"
++"PO-Revision-Date: 2018-05-27 11:49+0000\n"
+ "Last-Translator: Zdenek <chmelarz@gmail.com>\n"
+ "Language-Team: Czech (http://www.transifex.com/projects/p/fedora/language/cs/"
+ ")\n"
+ "Language: cs\n"
+ "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -901,7 +902,15 @@ msgstr ""
+ "Pokud jste přesvědčeni, že má $SOURCE_BASE_PATH mít ve výchozím stavu "
+ "schopnost $ACCESS."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"Pokud jste přesvědčeni, že má $SOURCE_BASE_PATH mít ve výchozím stavu "
++"přístup $ACCESS na $TARGET_CLASS se značkou $TARGET_TYPE."
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -909,7 +918,7 @@ msgstr ""
+ "Pokud jste přesvědčeni, že má $SOURCE_BASE_PATH mít ve výchozím stavu "
+ "přístup $ACCESS na $TARGET_BASE_PATH $TARGET_CLASS."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -917,7 +926,7 @@ msgstr ""
+ "Toto byste měli nahlásit jako chybu.\n"
+ "Abyste přístup povolili, můžete vygenerovat lokální modul pravidel."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/da.po b/plugins/po/da.po
+index 60bb35a..7932b36 100644
+--- a/plugins/po/da.po
++++ b/plugins/po/da.po
+@@ -9,17 +9,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Danish (http://www.transifex.com/projects/p/fedora/language/"
+ "da/)\n"
+ "Language: da\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -610,19 +610,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/de.po b/plugins/po/de.po
+index 9cb3900..2675974 100644
+--- a/plugins/po/de.po
++++ b/plugins/po/de.po
+@@ -16,23 +16,23 @@
+ # Thomas Spura <tomspur@fedoraproject.org>, 2008, 2009
+ # Hedda Peters <hpeters@redhat.com>, 2016. #zanata
+ # Lisa Stemmler <lstemmle@redhat.com>, 2016. #zanata
+-# Roman Spirgi <rspirgi@gmail.com>, 2017. #zanata
++# Roman Spirgi <bigant@fedoraproject.org>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-08 05:31-0500\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: German (http://www.transifex.com/projects/p/fedora/language/"
+ "de/)\n"
+ "Language: de\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -950,14 +950,20 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+@@ -965,7 +971,7 @@ msgstr ""
+ "Um diesen Zugriff zu erlauben, können Sie ein lokales Richtlinien-Modul "
+ "erstellen."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/en_GB.po b/plugins/po/en_GB.po
+index acf244d..5de3948 100644
+--- a/plugins/po/en_GB.po
++++ b/plugins/po/en_GB.po
+@@ -9,17 +9,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:31-0400\n"
++"PO-Revision-Date: 2017-09-01 08:31+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: English (United Kingdom) (http://www.transifex.com/projects/p/"
+ "fedora/language/en_GB/)\n"
+-"Language: en-GB\n"
++"Language: en_GB\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -697,19 +697,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/es.po b/plugins/po/es.po
+index f8fa6eb..df4b76b 100644
+--- a/plugins/po/es.po
++++ b/plugins/po/es.po
+@@ -16,21 +16,22 @@
+ # Máximo Castañeda Riloba <mcrcctm@gmail.com>, 2016. #zanata
+ # Máximo Castañeda Riloba <mcrcctm@gmail.com>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Máximo Castañeda Riloba <mcrcctm@gmail.com>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-08 05:31-0500\n"
++"PO-Revision-Date: 2018-06-27 05:02+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Spanish (http://www.transifex.com/projects/p/fedora/language/"
+ "es/)\n"
+ "Language: es\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -926,7 +927,15 @@ msgstr ""
+ "Si cree que $SOURCE_BASE_PATH debería tener la capacidad de $ACCESS de forma "
+ "predeterminada."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"Si cree que de manera predeterminada se debería permitir a $SOURCE_BASE_PATH "
++"el acceso $ACCESS sobre $TARGET_CLASS etiquetados como $TARGET_TYPE."
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -934,7 +943,7 @@ msgstr ""
+ "Si cree que de manera predeterminada se debería permitir a $SOURCE_BASE_PATH "
+ "el acceso $ACCESS sobre  $TARGET_BASE_PATH $TARGET_CLASS.     "
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -942,7 +951,7 @@ msgstr ""
+ "Debería reportar esto como un error.\n"
+ "Puede generar un módulo de política local para permitir este acceso."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/eu.po b/plugins/po/eu.po
+index 13a1307..4fcaa12 100644
+--- a/plugins/po/eu.po
++++ b/plugins/po/eu.po
+@@ -8,17 +8,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2015-02-20 02:21-0500\n"
++"PO-Revision-Date: 2015-02-20 07:21+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Basque (http://www.transifex.com/projects/p/fedora/language/"
+ "eu/)\n"
+ "Language: eu\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -586,19 +586,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/fi.po b/plugins/po/fi.po
+index a2c2e8d..c77a89b 100644
+--- a/plugins/po/fi.po
++++ b/plugins/po/fi.po
+@@ -10,17 +10,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-08-22 07:03-0400\n"
++"PO-Revision-Date: 2017-08-22 11:03+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Finnish (http://www.transifex.com/projects/p/fedora/language/"
+ "fi/)\n"
+ "Language: fi\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -611,19 +611,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/fr.po b/plugins/po/fr.po
+index 6f492e9..f701edf 100644
+--- a/plugins/po/fr.po
++++ b/plugins/po/fr.po
+@@ -22,17 +22,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-08 05:31-0500\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: French (http://www.transifex.com/projects/p/fedora/language/"
+ "fr/)\n"
+ "Language: fr\n"
+ "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -941,7 +941,13 @@ msgstr ""
+ "Si vous pensez que $SOURCE_BASE_PATH devrait avoir des capacités $ACCESS par "
+ "défaut."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -949,7 +955,7 @@ msgstr ""
+ "Si vous pensez que $SOURCE_BASE_PATH devrait être autorisé à accéder $ACCESS "
+ "sur $TARGET_BASE_PATH $TARGET_CLASS par défaut."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -957,7 +963,7 @@ msgstr ""
+ "Vous devriez rapporter ceci en tant qu'anomalie.\n"
+ "Vous pouvez générer un module de stratégie local pour autoriser cet accès."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/gu.po b/plugins/po/gu.po
+index 384aa3e..ace5554 100644
+--- a/plugins/po/gu.po
++++ b/plugins/po/gu.po
+@@ -13,17 +13,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Gujarati (http://www.transifex.com/projects/p/fedora/language/"
+ "gu/)\n"
+ "Language: gu\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -760,21 +760,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "તમે આ ભૂલનો અહેવાલ કરવો જોઇએ.\n"
+ "તમે આ પ્રવેશને પરવાનગી આપવા માટે સ્થાનિક પોલિસીને ઉત્પન્ન કરી શકો છો."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/hi.po b/plugins/po/hi.po
+index 1e14e77..37091c5 100644
+--- a/plugins/po/hi.po
++++ b/plugins/po/hi.po
+@@ -15,17 +15,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Hindi (http://www.transifex.com/projects/p/fedora/language/hi/"
+ ")\n"
+ "Language: hi\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -764,21 +764,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "आपको इसे बतौर बग रिपोर्ट करना चाहिए.\n"
+ "आपको इसकी पहुँच के लिए स्थानीय नीति मॉड्यूल उत्पन्न करना चाहिए."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/hu.po b/plugins/po/hu.po
+index 18e8525..c40bf84 100644
+--- a/plugins/po/hu.po
++++ b/plugins/po/hu.po
+@@ -15,17 +15,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Hungarian (http://www.transifex.com/projects/p/fedora/"
+ "language/hu/)\n"
+ "Language: hu\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -831,21 +831,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "Ezt jelentenie kell, mint hibát.\n"
+ "Hogy engedélyezze ezt a hozzáférést előállíthat egy helyi szabálymodult."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/it.po b/plugins/po/it.po
+index 8d90578..a8cae76 100644
+--- a/plugins/po/it.po
++++ b/plugins/po/it.po
+@@ -17,17 +17,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Italian (http://www.transifex.com/projects/p/fedora/language/"
+ "it/)\n"
+ "Language: it\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -894,14 +894,20 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+@@ -909,7 +915,7 @@ msgstr ""
+ "E' possibile generare un modulo di politica locale per consentire questo "
+ "accesso."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/ja.po b/plugins/po/ja.po
+index f8338c3..7328d24 100644
+--- a/plugins/po/ja.po
++++ b/plugins/po/ja.po
+@@ -15,21 +15,22 @@
+ # Kenzo Moriguchi <kmoriguc@redhat.com>, 2016. #zanata
+ # Ludek Janda <ljanda@redhat.com>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Vit Mojzis <vmojzis@redhat.com>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-12-07 10:40-0500\n"
++"PO-Revision-Date: 2018-07-30 02:38+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Japanese (http://www.transifex.com/projects/p/fedora/language/"
+ "ja/)\n"
+ "Language: ja\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -857,7 +858,15 @@ msgid ""
+ "default."
+ msgstr "$SOURCE_BASE_PATH には、$ACCESS 機能をデフォルトで持たせるべきと考える場合。"
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"$SOURCE_BASE_PATH に、$TARGET_TYPE とラベルされている $TARGET_CLASS への $ACCESS "
++"アクセスが、デフォルトで許可されるべきだと考える場合。"
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -865,7 +874,7 @@ msgstr ""
+ "$SOURCE_BASE_PATH に、 $TARGET_BASE_PATH $TARGET_CLASS の $ACCESS "
+ "アクセスがデフォルトで許可されるべきと考える場合。"
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -873,7 +882,7 @@ msgstr "バグとして報告してください。 \n"
+ "ローカルのポリシーモジュールを生成すると、\n"
+ " このアクセスを許可することができます。"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/kn.po b/plugins/po/kn.po
+index f0b59f3..8217b26 100644
+--- a/plugins/po/kn.po
++++ b/plugins/po/kn.po
+@@ -15,17 +15,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Kannada (http://www.transifex.com/projects/p/fedora/language/"
+ "kn/)\n"
+ "Language: kn\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -770,21 +770,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "ನೀವು ಇದನ್ನು ಒಂದು ದೋಷ ಎಂದು ವರದಿ ಮಾಡಬೇಕು.\n"
+ "ಈ ನಿಲುಕಣೆಯನ್ನು ಅನುಮತಿಸಲು ನೀವು ಒಂದು ಸ್ಥಳೀಯ ಪಾಲಿಸಿಯನ್ನು ಉತ್ಪಾದಿಸಬಹುದು."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/ko.po b/plugins/po/ko.po
+index c25dfd7..9663aca 100644
+--- a/plugins/po/ko.po
++++ b/plugins/po/ko.po
+@@ -13,17 +13,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Korean (http://www.transifex.com/projects/p/fedora/language/"
+ "ko/)\n"
+ "Language: ko\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -822,20 +822,26 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr "이 버그를 보고해야 합니다. \n"
+ "이러한 액세스를 허용하기 위해 로컬 정채 모듈을 생성할 수 있습니다. "
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/ml.po b/plugins/po/ml.po
+index 58dd0d5..d98e4e2 100644
+--- a/plugins/po/ml.po
++++ b/plugins/po/ml.po
+@@ -10,17 +10,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Malayalam (http://www.transifex.com/projects/p/fedora/"
+ "language/ml/)\n"
+ "Language: ml\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -774,21 +774,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "ഇതൊരു ബഗായി രേഖപ്പെടുത്തണം.\n"
+ "ഇതു് അനുവദിയ്ക്കുന്നതിനായി നിങ്ങള്‍ക്കൊരു ലോക്കല്‍ പോളിസി ഘടകം ലഭ്യമാക്കാം."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/mr.po b/plugins/po/mr.po
+index fdaae64..321c4b7 100644
+--- a/plugins/po/mr.po
++++ b/plugins/po/mr.po
+@@ -11,17 +11,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Marathi (http://www.transifex.com/projects/p/fedora/language/"
+ "mr/)\n"
+ "Language: mr\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -754,21 +754,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "यास बग म्हणून कळवा.\n"
+ "प्रवेश स्वीकारण्यासाठी तुम्ही स्थानीय करार घटक निर्माण करू शकता."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/nl.po b/plugins/po/nl.po
+index 92be58b..554a27e 100644
+--- a/plugins/po/nl.po
++++ b/plugins/po/nl.po
+@@ -9,21 +9,22 @@
+ # Geert Warrink <geert.warrink@onsnet.nu>, 2016. #zanata
+ # Geert Warrink <geert.warrink@onsnet.nu>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Geert Warrink <geert.warrink@onsnet.nu>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-12 10:34-0400\n"
++"PO-Revision-Date: 2018-05-26 02:00+0000\n"
+ "Last-Translator: Geert Warrink <geert.warrink@onsnet.nu>\n"
+ "Language-Team: Dutch (http://www.transifex.com/projects/p/fedora/language/nl/"
+ ")\n"
+ "Language: nl\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -925,7 +926,15 @@ msgstr ""
+ "Als je denkt dat $SOURCE_BASE_PATH standaard de $ACCESS mogelijkheid moet "
+ "hebben."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"Als je denkt dat $SOURCE_BASE_PATH standaard $ACCESS toegang moet hebben tot "
++"$TARGET_CLASS gelabeld met $TARGET_TYPE."
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -933,7 +942,7 @@ msgstr ""
+ "Als je denkt dat $SOURCE_BASE_PATH standaard $ACCESS toegang moet hebben tot "
+ "de  $TARGET_BASE_PATH $TARGET_CLASS."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -941,7 +950,7 @@ msgstr ""
+ "Je moet dit melden als een fout.\n"
+ "Je kunt een locale tactiek module genereren om deze toegang toe te staan."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/or.po b/plugins/po/or.po
+index 30b788e..d732cce 100644
+--- a/plugins/po/or.po
++++ b/plugins/po/or.po
+@@ -13,17 +13,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Oriya (http://www.transifex.com/projects/p/fedora/language/or/"
+ ")\n"
+ "Language: or\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -778,14 +778,20 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+@@ -793,7 +799,7 @@ msgstr ""
+ "ଏହି ଅଭିଗମ୍ୟକୁ ଅନୁମତି ଦେବା ପାଇଁ ଆପଣଙ୍କୁ ଗୋଟିଏ ସ୍ଥାନୀୟ ନିୟମାବଳୀ ଏକକାଂଶ "
+ "ସୃଷ୍ଟିକରିବା ଉଚିତ।"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/pa.po b/plugins/po/pa.po
+index 9c46231..677b039 100644
+--- a/plugins/po/pa.po
++++ b/plugins/po/pa.po
+@@ -12,17 +12,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Panjabi (Punjabi) (http://www.transifex.com/projects/p/fedora/"
+ "language/pa/)\n"
+ "Language: pa\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -755,21 +755,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "ਤੁਹਾਨੂੰ ਇਹ ਬੱਗ ਦੇ ਤੌਰ ਤੇ ਰਿਪੋਰਟ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।\n"
+ "ਤੁਸੀਂ ਇਸ ਪਹੁੰਚ ਨੂੰ ਮਨਜੂਰ ਕਰਨ ਲਈ ਇੱਕ ਲੋਕਲ ਪਾਲਿਸੀ ਬਣਾ ਸਕਦੇ ਹੋ।"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/pl.po b/plugins/po/pl.po
+index 80c3d17..1090308 100644
+--- a/plugins/po/pl.po
++++ b/plugins/po/pl.po
+@@ -8,22 +8,23 @@
+ # Piotr Drąg <piotrdrag@gmail.com>, 2016. #zanata
+ # Piotr Drąg <piotrdrag@gmail.com>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Piotr Drąg <piotrdrag@gmail.com>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 11:40-0400\n"
++"PO-Revision-Date: 2018-05-22 03:45+0000\n"
+ "Last-Translator: Piotr Drąg <piotrdrag@gmail.com>\n"
+ "Language-Team: Polish (http://www.transifex.com/projects/p/fedora/language/"
+ "pl/)\n"
+ "Language: pl\n"
+ "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+ "|| n%100>=20) ? 1 : 2);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -877,7 +878,15 @@ msgid ""
+ "default."
+ msgstr "Jeśli $SOURCE_BASE_PATH powinno mieć domyślnie możliwość $ACCESS."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"Jeśli $SOURCE_BASE_PATH powinno mieć domyślnie $ACCESS dostęp do "
++"$TARGET_CLASS z etykietami $TARGET_TYPE."
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -885,7 +894,7 @@ msgstr ""
+ "Aby $SOURCE_BASE_PATH powinno mieć domyślnie $ACCESS dostęp do "
+ "$TARGET_BASE_PATH $TARGET_CLASS."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -893,7 +902,7 @@ msgstr ""
+ "Proszę to zgłosić jako błąd.\n"
+ "Można utworzyć lokalny moduł polityki, aby umożliwić ten dostęp."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/pt.po b/plugins/po/pt.po
+index aa644fe..b9b6cbf 100644
+--- a/plugins/po/pt.po
++++ b/plugins/po/pt.po
+@@ -11,17 +11,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Portuguese (http://www.transifex.com/projects/p/fedora/"
+ "language/pt/)\n"
+ "Language: pt\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -710,19 +710,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/pt_BR.po b/plugins/po/pt_BR.po
+index 0f49ccd..294440d 100644
+--- a/plugins/po/pt_BR.po
++++ b/plugins/po/pt_BR.po
+@@ -17,17 +17,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Portuguese (Brazil) (http://www.transifex.com/projects/p/"
+ "fedora/language/pt_BR/)\n"
+-"Language: pt-BR\n"
++"Language: pt_BR\n"
+ "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -885,21 +885,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "Você deve informar que este é um erro.\n"
+ "Você pode gerar um módulo de política local para permitir este acesso."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/ru.po b/plugins/po/ru.po
+index 86dc039..2b24957 100644
+--- a/plugins/po/ru.po
++++ b/plugins/po/ru.po
+@@ -14,18 +14,18 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-20 11:36-0500\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Russian (http://www.transifex.com/projects/p/fedora/language/"
+ "ru/)\n"
+ "Language: ru\n"
+ "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+ "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -867,21 +867,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "Рекомендуется создать отчет об ошибке.\n"
+ "Чтобы разрешить доступ, можно создать локальный модуль политики."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/sr.po b/plugins/po/sr.po
+index b615622..ce0e4c6 100644
+--- a/plugins/po/sr.po
++++ b/plugins/po/sr.po
+@@ -11,18 +11,18 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:32-0400\n"
++"PO-Revision-Date: 2017-09-01 08:32+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Serbian (http://www.transifex.com/projects/p/fedora/language/"
+ "sr/)\n"
+ "Language: sr\n"
+ "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+ "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -704,19 +704,25 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/sv.po b/plugins/po/sv.po
+index a8902cc..74113d9 100644
+--- a/plugins/po/sv.po
++++ b/plugins/po/sv.po
+@@ -8,20 +8,21 @@
+ # Göran Uddeborg <goeran@uddeborg.se>, 2016. #zanata
+ # Göran Uddeborg <goeran@uddeborg.se>, 2017. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Göran Uddeborg <goeran@uddeborg.se>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:33-0400\n"
+-"Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
++"PO-Revision-Date: 2018-02-23 02:17+0000\n"
++"Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
+ "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
+ "Language: sv\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -875,7 +876,13 @@ msgid ""
+ msgstr ""
+ "Om du tror att $SOURCE_BASE_PATH borde ha förmågan $ACCESS som standard."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -883,7 +890,7 @@ msgstr ""
+ "Om du tror att $SOURCE_BASE_PATH borde tillåtas åtkomsten $ACCESS till "
+ "$TARGET_BASE_PATH $TARGET_CLASS som standard."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -891,12 +898,15 @@ msgstr ""
+ "Du bör rapportera detta som ett fel.\n"
+ "Du kan generera en lokal policymodul för att tillåta denna åtkomst."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+ "# semodule -i my-$MODULE_NAME.pp"
+ msgstr ""
++"Tillåt denna åtkomst för tillfället genom att köra:\n"
++"# ausearch -c '$SOURCE' --raw | audit2allow -M min-$MODULE_NAME\n"
++"# semodule -i min-$MODULE_NAME.pp"
+ 
+ #: ../src/connect_ports.py:27 ../src/sandbox_connect.py:29
+ msgid ""
+@@ -1671,6 +1681,8 @@ msgid ""
+ "# ausearch -x $SOURCE_PATH --raw | audit2allow -D -M my-$SOURCE\n"
+ "# semodule -i my-$SOURCE.pp"
+ msgstr ""
++"# ausearch -x $SOURCE_PATH -raw | audit2allow -D -M min-$SOURCE\n"
++"# semodule -i min-$SOURCE.pp"
+ 
+ #: ../src/mmap_zero.py:29
+ msgid ""
+diff --git a/plugins/po/ta.po b/plugins/po/ta.po
+index fcfe3a7..9ec140b 100644
+--- a/plugins/po/ta.po
++++ b/plugins/po/ta.po
+@@ -18,17 +18,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:33-0400\n"
++"PO-Revision-Date: 2017-09-01 08:33+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Tamil (http://www.transifex.com/projects/p/fedora/language/ta/"
+ ")\n"
+ "Language: ta\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -774,21 +774,27 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+ "இந்த ஒரு பிழையாக நீங்கள் அறிக்கையிடவும்.\n"
+ "இந்த அணுகலை அனுமதிக்க ஒரு உள்ளமை பாலிசி தொகுதியை உருவாக்க வேண்டும்."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/te.po b/plugins/po/te.po
+index 3cd20b6..3263e6c 100644
+--- a/plugins/po/te.po
++++ b/plugins/po/te.po
+@@ -12,17 +12,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 08:33-0400\n"
++"PO-Revision-Date: 2017-09-01 08:33+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Telugu (http://www.transifex.com/projects/p/fedora/language/"
+ "te/)\n"
+ "Language: te\n"
+ "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -764,14 +764,20 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr ""
+@@ -779,7 +785,7 @@ msgstr ""
+ "ఈ యాక్సెస్‌ను అనుమతించుట ద్వారా మీరు స్థానిక పాలసీ మాడ్యూల్‌ను వుద్భవింప "
+ "చేయగలరు."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/uk.po b/plugins/po/uk.po
+index 11509c4..a23a2bb 100644
+--- a/plugins/po/uk.po
++++ b/plugins/po/uk.po
+@@ -8,22 +8,23 @@
+ # Yuri Chornoivan <yurchor@ukr.net>, 2016. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
+ # Yuri Chornoivan <yurchor@ukr.net>, 2017. #zanata
++# Yuri Chornoivan <yurchor@ukr.net>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-09-01 12:05-0400\n"
++"PO-Revision-Date: 2018-05-22 10:37+0000\n"
+ "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
+ "Language-Team: Ukrainian (http://www.transifex.com/projects/p/fedora/"
+ "language/uk/)\n"
+ "Language: uk\n"
+ "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+ "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -903,7 +904,15 @@ msgstr ""
+ "Якщо ви вважаєте, що $SOURCE_BASE_PATH має бути надано типову можливість "
+ "$ACCESS."
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"Якщо ви вважаєте, що $SOURCE_BASE_PATH має бути надано типовий доступ "
++"$ACCESS  до $TARGET_CLASS з міткою $TARGET_BASE_PATH/"
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -911,7 +920,7 @@ msgstr ""
+ "Якщо ви вважаєте, що $SOURCE_BASE_PATH має бути надано типовий доступ "
+ "$ACCESS до $TARGET_BASE_PATH $TARGET_CLASS."
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+@@ -919,7 +928,7 @@ msgstr ""
+ "Вам слід повідомити про цю помилку як про ваду.\n"
+ "Ви можете створити модуль локальних правил для надання подібного доступу."
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/zh_CN.po b/plugins/po/zh_CN.po
+index 2df7512..448e3d1 100644
+--- a/plugins/po/zh_CN.po
++++ b/plugins/po/zh_CN.po
+@@ -17,17 +17,17 @@ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-08 05:31-0500\n"
++"PO-Revision-Date: 2017-12-08 11:36+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Chinese (China) (http://www.transifex.com/projects/p/fedora/"
+ "language/zh_CN/)\n"
+-"Language: zh-CN\n"
++"Language: zh_CN\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -804,20 +804,26 @@ msgid ""
+ "default."
+ msgstr ""
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+-"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
+ msgstr ""
+ 
+ #: ../src/catchall.py:55
+ msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"the $TARGET_BASE_PATH $TARGET_CLASS by default."
++msgstr ""
++
++#: ../src/catchall.py:57
++msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr "应该将这个情况作为 bug 报告。\n"
+ "可以生成本地策略模块以允许此访问。"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+diff --git a/plugins/po/zh_TW.po b/plugins/po/zh_TW.po
+index ab983e2..3c4f0a4 100644
+--- a/plugins/po/zh_TW.po
++++ b/plugins/po/zh_TW.po
+@@ -10,21 +10,22 @@
+ # Walter Cheuk <wwycheuk@gmail.com>, 2006
+ # Terry Chuang <tchuang@redhat.com>, 2016. #zanata
+ # Vit Mojzis <vmojzis@redhat.com>, 2017. #zanata
++# Peter Pan <pan93412@gmail.com>, 2018. #zanata
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: PACKAGE VERSION\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2017-11-20 17:16+0100\n"
++"POT-Creation-Date: 2018-05-18 16:24+0200\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"PO-Revision-Date: 2017-11-08 05:31-0500\n"
++"PO-Revision-Date: 2018-06-27 05:02+0000\n"
+ "Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
+ "Language-Team: Chinese (Taiwan) (http://www.transifex.com/projects/p/fedora/"
+ "language/zh_TW/)\n"
+-"Language: zh-TW\n"
++"Language: zh_TW\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
+-"X-Generator: Zanata 3.9.6\n"
++"X-Generator: Zanata 4.5.0\n"
+ 
+ #: ../src/allow_anon_write.py:27
+ msgid ""
+@@ -836,7 +837,15 @@ msgid ""
+ "default."
+ msgstr "若您相信 $SOURCE_BASE_PATH 應該預設有 $ACCESS 能力。"
+ 
+-#: ../src/catchall.py:53
++#: ../src/catchall.py:54
++msgid ""
++"If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
++"$TARGET_CLASS labeled $TARGET_TYPE by default."
++msgstr ""
++"如果你認為預設值 $SOURCE_BASE_PATH 應該在 $TARGET_CLASS （標籤  $TARGET_TYPE）上允許 $ACCESS "
++"存取權限"
++
++#: ../src/catchall.py:55
+ msgid ""
+ "If you believe that $SOURCE_BASE_PATH should be allowed $ACCESS access on "
+ "the $TARGET_BASE_PATH $TARGET_CLASS by default."
+@@ -844,19 +853,22 @@ msgstr ""
+ "若您相信 $SOURCE_BASE_PATH 應該預設允許在 $TARGET_BASE_PATH $TARGET_CLASS 上作 $ACCESS "
+ "存取。"
+ 
+-#: ../src/catchall.py:55
++#: ../src/catchall.py:57
+ msgid ""
+ "You should report this as a bug.\n"
+ "You can generate a local policy module to allow this access."
+ msgstr "您應將此回報為錯誤。\n"
+ "您可產生本機模組，以允許這項存取。"
+ 
+-#: ../src/catchall.py:56
++#: ../src/catchall.py:58
+ msgid ""
+ "Allow this access for now by executing:\n"
+ "# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
+ "# semodule -i my-$MODULE_NAME.pp"
+ msgstr ""
++"現在允許此存取，只需透過執行：\n"
++"# ausearch -c '$SOURCE' --raw | audit2allow -M my-$MODULE_NAME\n"
++"# semodule -i my-$MODULE_NAME.pp"
+ 
+ #: ../src/connect_ports.py:27 ../src/sandbox_connect.py:29
+ msgid ""
+@@ -1555,6 +1567,8 @@ msgid ""
+ "# ausearch -x $SOURCE_PATH --raw | audit2allow -D -M my-$SOURCE\n"
+ "# semodule -i my-$SOURCE.pp"
+ msgstr ""
++"# ausearch -x $SOURCE_PATH --raw | audit2allow -D -M my-$SOURCE\n"
++"# semodule -i my-$SOURCE.pp"
+ 
+ #: ../src/mmap_zero.py:29
+ msgid ""
+-- 
+2.17.2
+

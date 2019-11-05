@@ -3,11 +3,14 @@
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
 Version: 3.3.10
-Release: 1%{?dist}
+Release: 3%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://github.com/fedora-selinux/setroubleshoot
 Source0: https://releases.pagure.org/setroubleshoot/%{name}-%{version}.tar.gz
+Patch1: 0001-plugins-update-file-plugin.patch
+Patch2: 0002-plugins-Update-xen_image-plugin.patch
+Patch3: 0003-plugins-Update-qemu_blk_image-and-qemu_file_image.patch
 BuildArch: noarch
 
 BuildRequires: perl-XML-Parser
@@ -41,6 +44,14 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Mon Aug 19 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.10-3
+- Rebuild with gating enabled (#1682462)
+
+* Fri Aug 16 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.10-2
+- update "file" plugin (#1649818)
+- Update "xen_image" plugin (#1649831)
+- Update qemu_blk_image and qemu_file_image (#1649838)
+
 * Fri Dec  7 2018 Petr Lautrbach <plautrba@redhat.com> - 3.3.10-1
 - Handle no "allowed_target_types" properly
 - bind_ports: Do not use when there are no allowed_target_types

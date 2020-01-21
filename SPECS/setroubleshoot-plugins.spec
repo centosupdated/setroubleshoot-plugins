@@ -2,12 +2,15 @@
 
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.3.10
+Version: 3.3.11
 Release: 1%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://github.com/fedora-selinux/setroubleshoot
 Source0: https://releases.pagure.org/setroubleshoot/%{name}-%{version}.tar.gz
+# https://pagure.io/setroubleshoot
+# git format-patch -N cb40f56e7bd9ed91cdcecddc1c1d6048821bc80a -- plugins
+# for j in [0-9]*.patch; do printf "Patch%s: %s\n" ${j/-*/} $j; done
 BuildArch: noarch
 
 BuildRequires: perl-XML-Parser
@@ -41,6 +44,18 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Mon Nov 18 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.11-1
+- Add plugin which analyzes execmem denials (#1649842)
+- Add missing "If " strings
+
+* Mon Aug 19 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.10-3
+- Rebuild with gating enabled (#1682462)
+
+* Fri Aug 16 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.10-2
+- update "file" plugin (#1649818)
+- Update "xen_image" plugin (#1649831)
+- Update qemu_blk_image and qemu_file_image (#1649838)
+
 * Fri Dec  7 2018 Petr Lautrbach <plautrba@redhat.com> - 3.3.10-1
 - Handle no "allowed_target_types" properly
 - bind_ports: Do not use when there are no allowed_target_types

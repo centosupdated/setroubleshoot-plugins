@@ -2,15 +2,16 @@
 
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.3.10
-Release: 3%{?dist}
+Version: 3.3.11
+Release: 2%{?dist}
 License: GPLv2+
 Group: Applications/System
 URL: https://github.com/fedora-selinux/setroubleshoot
 Source0: https://releases.pagure.org/setroubleshoot/%{name}-%{version}.tar.gz
-Patch1: 0001-plugins-update-file-plugin.patch
-Patch2: 0002-plugins-Update-xen_image-plugin.patch
-Patch3: 0003-plugins-Update-qemu_blk_image-and-qemu_file_image.patch
+# https://pagure.io/setroubleshoot
+# git format-patch -N cb40f56e7bd9ed91cdcecddc1c1d6048821bc80a -- plugins
+# for j in [0-9]*.patch; do printf "Patch%s: %s\n" ${j/-*/} $j; done
+Patch0001: 0001-Update-translations.patch
 BuildArch: noarch
 
 BuildRequires: perl-XML-Parser
@@ -44,6 +45,13 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Fri Jan 17 2020 Vit Mojzis <vmojzis@redhat.com> - 3.3.11-2
+- Update translations (#1754992)
+
+* Mon Nov 18 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.11-1
+- Add plugin which analyzes execmem denials (#1649842)
+- Add missing "If " strings
+
 * Mon Aug 19 2019 Vit Mojzis <vmojzis@redhat.com> - 3.3.10-3
 - Rebuild with gating enabled (#1682462)
 

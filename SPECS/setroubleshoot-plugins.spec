@@ -2,7 +2,7 @@
 
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.3.12
+Version: 3.3.13
 Release: 1%{?dist}
 License: GPLv2+
 Group: Applications/System
@@ -45,6 +45,10 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Wed Aug 12 2020 Vit Mojzis <vmojzis@redhat.com> - 3.3.13-1
+- Add 'fur' into shipped locales
+- Update translations (#1820571)
+
 * Tue Apr 28 2020 Vit Mojzis <vmojzis@redhat.com> - 3.3.12-1
 - Use get_package_nvr* functions instead of get_rpm_nvr*
 - Update deprecated type references (#1829306)

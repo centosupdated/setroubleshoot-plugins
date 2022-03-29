@@ -2,15 +2,16 @@
 
 Summary: Analysis plugins for use with setroubleshoot
 Name: setroubleshoot-plugins
-Version: 3.3.13
+Version: 3.3.14
 Release: 1%{?dist}
 License: GPLv2+
 Group: Applications/System
-URL: https://github.com/fedora-selinux/setroubleshoot
+URL: https://gitlab.com/setroubleshoot/plugins
 Source0: https://releases.pagure.org/setroubleshoot/%{name}-%{version}.tar.gz
 # https://pagure.io/setroubleshoot
-# git format-patch -N setroubleshoot-plugins-<version> -- plugins
+# git format-patch -N setroubleshoot-plugins-<version>
 # i=1; for j in 00*patch; do printf "Patch%04d: %s\n" $i $j; i=$((i+1));done
+Patch0001: 0001-Update-translations.patch
 BuildArch: noarch
 
 BuildRequires: perl-XML-Parser
@@ -25,7 +26,7 @@ data and system data to provide user friendly reports describing how
 to interpret SELinux AVC denials.
 
 %prep
-%autosetup -p 2
+%autosetup -p 1
 
 %build
 %configure PYTHON=%{__python3}
@@ -45,6 +46,9 @@ rm -rf %{buildroot}
 %{_datadir}/setroubleshoot/plugins
 
 %changelog
+* Mon Sep 27 2021 Vit Mojzis <vmojzis@redhat.com> - 3.3.14-1
+- Update translations (#1962034)
+
 * Wed Aug 12 2020 Vit Mojzis <vmojzis@redhat.com> - 3.3.13-1
 - Add 'fur' into shipped locales
 - Update translations (#1820571)
